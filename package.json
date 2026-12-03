@@ -1,0 +1,25 @@
+{
+  "name": "versos-ia",
+  "version": "1.0.0",
+  "description": "Programa de consola que crea un verso literario y su audio a partir de una situación, un mundo imaginario y 3 sentimientos.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "poesia",
+    "ia",
+    "texto-a-voz",
+    "videojuegos",
+    "consola"
+  ],
+  "author": "angelots",
+  "license": "ISC",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "dependencies": {
+    "object-hash": "^3.0.0"
+  }
+}
